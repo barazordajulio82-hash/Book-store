@@ -167,7 +167,6 @@ main {
   color: var(--texto-claro);
 }
 
-/* Footer */
 .custom-footer {
   background-color: black;
   border-top: 2px solid var(--acento);
